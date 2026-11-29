@@ -15,10 +15,6 @@ A4, A5 or US Letter. No sign-up, no build step.
 
 </div>
 
-[☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
-
-</div>
-
 ---
 
 ## 📄 Pages
