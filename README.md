@@ -11,6 +11,10 @@ A4, A5 or US Letter. No sign-up, no build step.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![No Build](https://img.shields.io/badge/setup-no%20build%20step-brightgreen)
 
+[🌐 Open the App](https://handlevault-official.github.io/planners-daily-reset-planner/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
+
+</div>
+
 [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
 
 </div>
