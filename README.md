@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/planner-studio.png." alt="Handle Vault Planner Studio: printable planner pages with checklist, calendar and hourly schedule" width="700" />
+<img src="./assets/planner-studio.png" alt="Handle Vault Planner Studio: printable planner pages with checklist, calendar and hourly schedule" width="700" />
 
 # Handle Vault Planner Studio
 
