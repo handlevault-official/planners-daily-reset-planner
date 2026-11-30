@@ -2,6 +2,11 @@
 
 <img src="./assets/planner-studio.png" alt="Handle Vault Planner Studio: printable planner pages with checklist, calendar and hourly schedule" width="700" />
 
+<details>
+<summary></summary>
+
+<br />
+
 # Handle Vault Planner Studio
 
 **Design a printable planner in your browser, fill it in, and download it as a print-ready PDF.**
@@ -13,11 +18,11 @@ A4, A5 or US Letter. No sign-up, no build step.
 
 [🌐 Open the App](https://handlevault-official.github.io/planners-daily-reset-planner/) · [☕ Support on Ko-fi](https://ko-fi.com/handlevaultofficial)
 
-</div>
-
 ---
 
-## 📄 Pages
+<div align="left">
+
+### 📄 Pages
 
 | File | What it is |
 | --- | --- |
@@ -27,7 +32,7 @@ A4, A5 or US Letter. No sign-up, no build step.
 
 Both pages share one unlock, so a code or pass works on either page.
 
-## ✨ Features
+### ✨ Features
 
 - 📅 **Dates:**
   - *Choose the date*: pick the date, then retype it on the page if you like.
@@ -40,7 +45,7 @@ Both pages share one unlock, so a code or pass works on either page.
 - 🎨 **Styles:** 33 styles (cute, aesthetic, pixel, line art, motivational, masculine, seasonal) and a Clean / Light / Overload decoration level.
 - 🖨️ **Export:** Download PDF or Print, in A4, A5 or US Letter, with a binder safe zone option.
 
-## 💸 Free and paid
+### 💸 Free and paid
 
 | | Free starters | Paid planners | Date-range export |
 | --- | --- | --- | --- |
@@ -51,7 +56,7 @@ Both pages share one unlock, so a code or pass works on either page.
 - A single-planner code ($1 to $8) unlocks every planner priced at or below that amount, with no end date.
 - The unlock is saved on the customer's device and is reused for every planner, date and export until a pass ends.
 
-## ☕ Ko-fi setup
+### ☕ Ko-fi setup
 
 1. In Ko-fi, create 8 shop items ("Planner Unlock $1" to "$8") and 3 pass items (Weekly, Monthly, Yearly).
 2. In each item's thank-you message, put the matching code and a link such as `https://your-site.vercel.app/?code=HV3-XXXXX-XXXXX`. The code appears in the box and the buyer clicks **Apply**.
@@ -59,23 +64,25 @@ Both pages share one unlock, so a code or pass works on either page.
 
 > **Note:** Ko-fi cannot tell a static site who has paid, so passes are prepaid periods that customers renew by buying again. The unlock is a soft paywall: someone who edits the page code can bypass it. For stronger protection you would need a small server that verifies Ko-fi payments.
 
-## 🚀 Deploy
+### 🚀 Deploy
 
 Upload `index.html`, `seasonal.html`, `config.js`, `planner-studio.png` and this README to the root of the repo, then connect it to Vercel (Framework Preset: **Other**) or turn on GitHub Pages.
 
 The pages load fonts, jsPDF and html2canvas from public CDNs, so visitors need an internet connection.
 
-## 🛠️ Customize
+### 🛠️ Customize
 
 - **Catalog:** edit the `RAW` list near the top of each page's script (`Name|emoji|type|skin|blocks`).
 - **Free starters:** change `FREE_N` (the simplest planners become free).
 - **Styles:** edit the `T` and `SK` objects.
 - **Quotes:** edit the `QT` list.
 
+</div>
+
 ---
 
-<div align="center">
-
 Made with 💖 by **HandleVault Digital**
+
+</details>
 
 </div>
